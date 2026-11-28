@@ -22,3 +22,11 @@ desktop.ini
 
 # Composer (not used yet)
 /vendor/
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/

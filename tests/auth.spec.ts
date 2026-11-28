@@ -1,0 +1,38 @@
+import { test, expect } from '@playwright/test';
+
+test('test', async ({ page }) => {
+  await page.goto('http://localhost/campus-canteen/');
+  await page.getByRole('link', { name: 'Sign up' }).click();
+  await page.getByRole('textbox', { name: 'Full name' }).click();
+  await page.getByRole('textbox', { name: 'Full name' }).fill('');
+  await page.getByRole('textbox', { name: 'Full name' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Full name' }).fill('A');
+  await page.getByRole('textbox', { name: 'Full name' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Full name' }).fill('Arron ');
+  await page.getByRole('textbox', { name: 'Full name' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Full name' }).fill('Arron C');
+  await page.getByRole('textbox', { name: 'Full name' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Full name' }).fill('Arron Calinawan');
+  await page.getByRole('textbox', { name: 'Email address' }).click();
+  await page.getByRole('textbox', { name: 'Email address' }).fill('a');
+  await page.getByRole('textbox', { name: 'Email address' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Email address' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Email address' }).fill('a');
+  await page.getByRole('textbox', { name: 'Email address' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Email address' }).fill('A');
+  await page.getByRole('textbox', { name: 'Email address' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Email address' }).fill('Arron@gmail.com');
+  await page.getByRole('textbox', { name: 'Password', exact: true }).click();
+  await page.getByRole('textbox', { name: 'Password', exact: true }).fill('12345678');
+  await page.getByRole('textbox', { name: 'Confirm password' }).click();
+  await page.getByRole('textbox', { name: 'Confirm password' }).fill('12345678');
+  await page.getByRole('button', { name: 'Register as student →' }).click();
+  await page.getByRole('textbox', { name: 'Email address' }).click();
+  await page.getByRole('textbox', { name: 'Email address' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Email address' }).fill('A');
+  await page.getByRole('textbox', { name: 'Email address' }).press('CapsLock');
+  await page.getByRole('textbox', { name: 'Email address' }).fill('Arron@gmail.com');
+  await page.getByRole('textbox', { name: 'Password' }).click();
+  await page.getByRole('textbox', { name: 'Password' }).fill('12345678');
+  await page.getByRole('button', { name: 'Log in →' }).click();
+});

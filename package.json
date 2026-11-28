@@ -1,0 +1,26 @@
+{
+  "name": "campus-canteen",
+  "version": "1.0.0",
+  "description": "A multi-vendor canteen ordering system built with **plain PHP 8 + MySQLi**. Students browse the campus stalls, place pickup orders and follow the status live; each stall has its own dashboard for its menu and incoming orders.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "playwright test --ui",
+    "test": "playwright test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jazxander00/campus-canteen.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jazxander00/campus-canteen/issues"
+  },
+  "homepage": "https://github.com/jazxander00/campus-canteen#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  }
+}
